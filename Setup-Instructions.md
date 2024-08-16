@@ -9,4 +9,4 @@ Follow these steps to set up the Genetic Editing Project on your local machine.
 ## Installation
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/genetic-editing-project.git
+   git clone https://github.com/Lykman/genetic-editing-project.git
